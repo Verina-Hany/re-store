@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/log.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="left">
+        <div class="left">
+          <div class="sign-buttons">
+            <button id="loginBtn" class="lbtn active">Login</button>
+            <button id="signupBtn" class="lbtn">Sign Up</button>
+          </div>
+          
+          <div id="errorBox" style="display:none; color:red; margin-bottom:15px; font-weight:bold;"></div>
+          <form id="loginForm" action="login.php" method="POST">
+            <div class="email inpt">
+              <img
+                src="imgs/login/email.gif"
+                alt="email-icon"
+                class="email-icon icns"
+              />
+              <input
+                type="email"
+                placeholder="Email or Phone Number"
+                id="l-email"
+                name="email"
+              />
+            </div>
+            <div class="pass inpt">
+              <img
+                src="imgs/login/lock.gif"
+                alt="lock-icon"
+                class="lock-icon icns"
+              />
+              <input type="password" placeholder="Password" id="l-pass" name="password" />
+            </div>
+            <div class="just">
+              <a href="forget-password.html">Forget your password?</a>
+              <button type="submit" id="login-button">
+                Login
+              </button>
+            </div>
+          </form>
+         
+
+          <form id="signupForm" action="register.php" style="display: none" method="POST">
+            <div class="user inpt">
+              <img src="imgs/login/user1.gif" alt="user-icon" class="icns" />
+              <input type="text" placeholder="Full Name" id="name" name="name" />
+            </div>
+            <div class="email inpt">
+              <img src="imgs/login/email.gif" alt="email-icon" class="icns" />
+              <input type="email" placeholder="Email Address" id="username" name="email"/>
+            </div>
+            <div class="pass inpt">
+              <img src="imgs/login/lock.gif" alt="lock-icon" class="icns" />
+              <input
+                type="password"
+                placeholder="Create Password"
+                id="password" 
+                name="password"
+              />
+            </div>
+            <div class="just">
+              <button class="r-btn" type="submit">
+                Register
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="right">
+        <div class="logo-container">
+          <span class="logo-text">ReSt</span>
+          <img
+            src="imgs/login/logo.gif"
+            alt="gif-icon"
+            class="eco-earth-inline"
+          />
+          <span class="logo-text">re</span>
+        </div>
+        <img
+          src="imgs/login/Computer troubleshooting-amico.svg"
+          alt="background"
+          class="environment-background"
+        />
+      </div>
+    </div>
+    <script src="js/login.js"></script>
+  </body>
+</html>

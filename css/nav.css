@@ -1,0 +1,265 @@
+* {
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+:root {
+  --mainColor: #2c9664;
+  --mainColorBack: #2c966495;
+  --secondaryColor: #f6a823;
+  --secondaryColorBack: #e8c468;
+  --backgroundColor: #deeee5;
+  --disableColor: #888;
+  --mainFont: "Space Grotesk", sans-serif;
+  --dark-bg: #152720;
+  --light-gray: #f4f7f6;
+  --border-color: #e0e0e0;
+}
+
+body {
+  font-family: var(--mainFont);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(40px);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+nav {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  color: black;
+  min-width: fit-content;
+}
+
+.logo img {
+  width: auto;
+  height: 32px;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover img {
+  transform: scale(1.05);
+}
+
+.logo span {
+  font-size: 18px;
+  font-weight: 700;
+  font-family: var(--mainFont);
+  letter-spacing: -0.5px;
+}
+
+.logo span:last-child {
+  color: var(--mainColor);
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex: 1;
+}
+
+nav ul li a {
+  color: var(--disableColor);
+  white-space: nowrap;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+  background-color: transparent;
+  border: 1px solid transparent;
+}
+
+nav ul li a:hover {
+  color: var(--disableColor);
+  background-color: #88888838;
+  border-color: none;
+}
+
+nav ul li a.active {
+  background-color: var(--backgroundColor);
+  color: var(--mainColor);
+  font-weight: 600;
+  color: var(--mainColor);
+  font-weight: 600;
+}
+
+.h-icns {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.h-icns .cartlink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px !important;
+  height: 25px !important;
+  flex-shrink: 0;
+}
+
+.h-icns .cartlink:hover {
+  transform: scale(1.1);
+}
+
+.h-icns .cartlink img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  display: block;
+}
+.h-icns img:last-of-type {
+  width: auto;
+  height: 40px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.h-icns a,
+.h-icns img {
+  transition: transform 0.3s ease;
+}
+
+.h-icns a:hover,
+.h-icns img:hover {
+  transform: scale(1.1);
+}
+
+.h-icns span {
+  font-size: 13px;
+  color: var(--disableColor);
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+}
+.dashboardlink {
+  margin-right: 15px;
+  font-weight: bold;
+  color: inherit;
+  text-decoration: none;
+}
+.loginlink {
+  margin-right: 15px;
+  font-weight: bold;
+  color: inherit;
+  text-decoration: none;
+}
+.wishlistlink {
+  font-size: 22px;
+  color: #e74c3c;
+  transition: transform 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+/* ========== TABLET RESPONSIVE ========== */
+@media (max-width: 992px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  nav {
+    height: 65px;
+    gap: 15px;
+  }
+
+  nav ul {
+    gap: 5px;
+  }
+
+  nav ul li a {
+    font-size: 13px;
+    padding: 6px 12px;
+  }
+
+  .h-icns {
+    gap: 15px;
+  }
+}
+
+/* ========== MOBILE RESPONSIVE ========== */
+@media (max-width: 768px) {
+  nav {
+    height: auto;
+    padding: 10px 0;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav ul {
+    width: 100%;
+    justify-content: center;
+    gap: 4px;
+    flex-wrap: wrap;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .h-icns {
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+}
+/* ========== Mobile Portrait RESPONSIVE ========== */
+
+@media (max-width: 480px) {
+  .logo span {
+    font-size: 15px;
+  }
+
+  .logo img {
+    height: 26px;
+  }
+
+  nav ul li a {
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+
+  /* ========== Mobile Portrait Eco-Friendly RESPONSIVE ========== */
+  .h-icns span {
+    font-size: 0;
+  }
+  .h-icns span img {
+    height: 35px;
+  }
+
+  .dashboardlink,
+  .loginlink {
+    font-size: 12px;
+    margin-right: 5px;
+  }
+}
